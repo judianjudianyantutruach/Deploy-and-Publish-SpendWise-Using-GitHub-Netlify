@@ -1,9 +1,9 @@
 
-# SpendWise - Personal Budget Tracker
+# Deploy-and-Publish-SpendWise-Using-GitHub-Netlify
 
 ## Project Description
 
-SpendWise is a personal budget tracking dashboard that helps users manage their income, monitor expenses, set monthly budgets, and track their remaining balance.
+ Deploy-and-Publish-SpendWise-Using-GitHub-Netlify is a personal budget tracking dashboard that helps users manage their income, monitor expenses, set monthly budgets, and track their remaining balance.
 
 The application provides a simple and user-friendly interface for managing personal financial records.
 
